@@ -50,43 +50,43 @@
     <!-- Daily activity sparkline -->
     <g class="line l2">
       <text class="label" x="44" y="112">activity</text>
-      <rect class="spark" x="170" y="111" width="10" height="3" rx="1.5" />
+      <rect class="spark-idle" x="170" y="112" width="10" height="2" rx="1.5" />
       <rect class="spark-idle" x="184" y="112" width="10" height="2" rx="1.5" />
-      <rect class="spark-idle" x="198" y="112" width="10" height="2" rx="1.5" />
+      <rect class="spark" x="198" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="212" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="226" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="240" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="254" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="268" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="282" y="110" width="10" height="4" rx="1.5" />
-      <rect class="spark" x="296" y="94" width="10" height="20" rx="1.5" />
-      <rect class="spark" x="310" y="105" width="10" height="9" rx="1.5" />
-      <rect class="spark" x="324" y="110" width="10" height="4" rx="1.5" />
+      <rect class="spark" x="268" y="110" width="10" height="4" rx="1.5" />
+      <rect class="spark" x="282" y="94" width="10" height="20" rx="1.5" />
+      <rect class="spark" x="296" y="105" width="10" height="9" rx="1.5" />
+      <rect class="spark" x="310" y="110" width="10" height="4" rx="1.5" />
+      <rect class="spark" x="324" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="338" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="352" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="366" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="380" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="394" y="103" width="10" height="11" rx="1.5" />
-      <rect class="spark" x="408" y="105" width="10" height="9" rx="1.5" />
+      <rect class="spark" x="380" y="103" width="10" height="11" rx="1.5" />
+      <rect class="spark" x="394" y="105" width="10" height="9" rx="1.5" />
+      <rect class="spark" x="408" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="422" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="436" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="450" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="464" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="478" y="110" width="10" height="4" rx="1.5" />
+      <rect class="spark" x="464" y="110" width="10" height="4" rx="1.5" />
+      <rect class="spark" x="478" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="492" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="506" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark-idle" x="520" y="112" width="10" height="2" rx="1.5" />
+      <rect class="spark-idle" x="506" y="112" width="10" height="2" rx="1.5" />
+      <rect class="spark" x="520" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="534" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="548" y="111" width="10" height="3" rx="1.5" />
       <rect class="spark" x="562" y="111" width="10" height="3" rx="1.5" />
-      <rect class="spark" x="576" y="111" width="10" height="3" rx="1.5" />
-      <text x="600" y="112"><tspan class="num">27</tspan><tspan class="label">/30 days active</tspan></text>
+      <rect class="spark-idle" x="576" y="112" width="10" height="2" rx="1.5" />
+      <text x="600" y="112"><tspan class="num">26</tspan><tspan class="label">/30 days active</tspan></text>
     </g>
 
     <!-- Totals -->
     <text class="line l3" y="152">
-      <tspan class="label" x="44">contributions</tspan><tspan class="num" x="170">910</tspan>
-      <tspan class="label" x="310">repositories</tspan><tspan class="num" x="430">13</tspan>
+      <tspan class="label" x="44">contributions</tspan><tspan class="num" x="170">891</tspan>
+      <tspan class="label" x="310">repositories</tspan><tspan class="num" x="430">12</tspan>
     </text>
 
     <!-- Languages by share of commits -->
@@ -94,14 +94,14 @@
     <g class="line" style="animation-delay: 0.85s">
       <text class="cmd" x="170" y="190">Kotlin</text>
       <rect class="track" x="310" y="190" width="280" height="10" rx="2" transform="translate(0 -10)" />
-      <rect class="bar" x="310" y="190" width="117" height="10" rx="2" transform="translate(0 -10)" />
-      <text class="num" x="640" y="190" text-anchor="end">42%</text>
+      <rect class="bar" x="310" y="190" width="120" height="10" rx="2" transform="translate(0 -10)" />
+      <text class="num" x="640" y="190" text-anchor="end">43%</text>
     </g>
     <g class="line" style="animation-delay: 1.00s">
       <text class="cmd" x="170" y="214">Dart</text>
       <rect class="track" x="310" y="214" width="280" height="10" rx="2" transform="translate(0 -10)" />
-      <rect class="bar" x="310" y="214" width="114" height="10" rx="2" transform="translate(0 -10)" />
-      <text class="num" x="640" y="214" text-anchor="end">41%</text>
+      <rect class="bar" x="310" y="214" width="117" height="10" rx="2" transform="translate(0 -10)" />
+      <text class="num" x="640" y="214" text-anchor="end">42%</text>
     </g>
     <g class="line" style="animation-delay: 1.15s">
       <text class="cmd" x="170" y="238">PHP</text>
@@ -112,21 +112,21 @@
     <g class="line" style="animation-delay: 1.30s">
       <text class="cmd" x="170" y="262">TypeScript</text>
       <rect class="track" x="310" y="262" width="280" height="10" rx="2" transform="translate(0 -10)" />
-      <rect class="bar" x="310" y="262" width="14" height="10" rx="2" transform="translate(0 -10)" />
-      <text class="num" x="640" y="262" text-anchor="end">5%</text>
+      <rect class="bar" x="310" y="262" width="8" height="10" rx="2" transform="translate(0 -10)" />
+      <text class="num" x="640" y="262" text-anchor="end">3%</text>
     </g>
     <g class="line" style="animation-delay: 1.45s">
       <text class="cmd" x="170" y="286">Python</text>
       <rect class="track" x="310" y="286" width="280" height="10" rx="2" transform="translate(0 -10)" />
-      <rect class="bar" x="310" y="286" width="5" height="10" rx="2" transform="translate(0 -10)" />
-      <text class="num" x="640" y="286" text-anchor="end">2%</text>
+      <rect class="bar" x="310" y="286" width="8" height="10" rx="2" transform="translate(0 -10)" />
+      <text class="num" x="640" y="286" text-anchor="end">3%</text>
     </g>
 
     <!-- Active Prompt & Sync Timestamp -->
     <g class="line l8">
       <text class="prompt" x="24" y="334">❯</text>
       <rect class="cursor" x="42" y="334" width="9" height="16" transform="translate(0 -13)" />
-      <text class="muted" x="796" y="334" text-anchor="end">synced 2026-12-03 08:00 UTC</text>
+      <text class="muted" x="796" y="334" text-anchor="end">synced 2026-12-04 15:12 UTC</text>
     </g>
   </g>
 </svg>
